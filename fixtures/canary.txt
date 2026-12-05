@@ -1,0 +1,4 @@
+PAPERCLIP_SYNTHETIC_CANARY_V1
+fixture_id=001
+expected_value=42
+classification=synthetic_public
